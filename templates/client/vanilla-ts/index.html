@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Antom Payment Element · Vanilla TypeScript</title>
+  </head>
+  <body>
+    <main class="checkout-card">
+      <p class="eyebrow">ANTOM SAMPLE</p>
+      <h1>Complete your payment</h1>
+      <p class="summary">Sample order · USD 1.00</p>
+      <div id="payment-element" aria-label="Payment methods"></div>
+      <button id="pay-button" type="button" disabled>Pay now</button>
+      <p id="status" role="status" aria-live="polite">Creating a secure payment session…</p>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

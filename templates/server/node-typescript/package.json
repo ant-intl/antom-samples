@@ -1,0 +1,22 @@
+{
+  "name": "antom-node-typescript-sample",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node --env-file=.env dist/src/server.js",
+    "dev": "tsc -p tsconfig.json && node --env-file=.env dist/src/server.js",
+    "test": "tsc -p tsconfig.json && node --test dist/test/server.test.js"
+  },
+  "dependencies": {
+    "@antom-tech/node": "^0.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.11",
+    "typescript": "^7.0.2"
+  },
+  "engines": {
+    "node": ">=22.23.5"
+  }
+}

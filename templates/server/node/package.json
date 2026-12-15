@@ -1,0 +1,17 @@
+{
+  "name": "antom-node-sample",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file=.env src/server.js",
+    "dev": "node --watch --env-file=.env src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@antom-tech/node": "^0.1.2"
+  },
+  "engines": {
+    "node": ">=22.23.5"
+  }
+}

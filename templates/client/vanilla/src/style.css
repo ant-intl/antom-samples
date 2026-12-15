@@ -1,0 +1,69 @@
+:root {
+  color: #17202a;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  background: #f4f7fb;
+  font-synthesis: none;
+}
+
+body {
+  display: grid;
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  place-items: center;
+}
+
+.checkout-card {
+  width: min(520px, calc(100% - 48px));
+  padding: 32px;
+  border: 1px solid #e4e9f0;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 20px 60px rgb(34 54 84 / 10%);
+}
+
+.eyebrow {
+  margin: 0;
+  color: #1967d2;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+h1 {
+  margin: 8px 0;
+  font-size: clamp(28px, 6vw, 40px);
+}
+
+.summary,
+#status {
+  color: #667085;
+}
+
+#payment-element {
+  min-height: 160px;
+  margin: 28px 0 20px;
+}
+
+button {
+  width: 100%;
+  padding: 14px 20px;
+  border: 0;
+  border-radius: 10px;
+  color: #fff;
+  background: #1967d2;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: wait;
+  opacity: 0.55;
+}
+
+#status {
+  min-height: 24px;
+  margin: 14px 0 0;
+  font-size: 14px;
+}

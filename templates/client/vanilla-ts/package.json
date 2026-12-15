@@ -1,0 +1,23 @@
+{
+  "name": "antom-vanilla-ts-sample",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "check": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@alipay/ams-checkout": "^2.0.25"
+  },
+  "devDependencies": {
+    "vite": "^8.2.2",
+    "@types/node": "^20.19.11",
+    "typescript": "^6.0.3"
+  },
+  "engines": {
+    "node": ">=22.23.5"
+  }
+}

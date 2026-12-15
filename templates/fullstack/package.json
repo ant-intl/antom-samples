@@ -1,0 +1,17 @@
+{
+  "name": "antom-fullstack-sample",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Run the Antom server and client samples together.",
+  "workspaces": ["server", "client"],
+  "scripts": {
+    "dev": "concurrently --kill-others --names server,client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.4"
+  },
+  "engines": {
+    "node": ">=22.23.5"
+  }
+}

@@ -1,0 +1,4 @@
+# Keep installed packages, generated output, and local credentials out of Git.
+node_modules/
+dist/
+.env
